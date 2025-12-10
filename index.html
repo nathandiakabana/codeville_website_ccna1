@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CCNA 1 – Réponses Examen Final</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Récapitulatif des questions et réponses du CCNA 1 - Notions de base sur les réseaux (ITN), organisé par thèmes avec recherche rapide.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>CCNA 1 – Réponses Examen Final</h1>
+    <p>Notions de base sur les réseaux (ITN v7.0)</p>
+</header>
+
+<nav class="main-nav">
+    <a href="index.html">Accueil</a>
+    <a href="questions/osi.html">Modèle OSI</a>
+    <a href="questions/ip-subnetting.html">IP & Sous-réseaux</a>
+    <a href="questions/wireless-security.html">Sans fil & Sécurité</a>
+    <a href="questions/commands.html">Commandes Cisco</a>
+    <a href="questions/protocols-ports.html">Protocoles & Ports</a>
+    <a href="questions/wan.html">Technologies WAN</a>
+    <a href="questions/ipv6.html">IPv6</a>
+    <a href="questions/troubleshooting.html">Dépannage & Divers</a>
+    <a href="all-questions.html">Tout en un</a>
+</nav>
+
+<main class="content">
+    <section>
+        <h2>Recherche rapide</h2>
+        <input type="text" id="search" placeholder="Rechercher une question ou un mot-clé..." onkeyup="searchQuestions()">
+        <p class="search-help">Tape un mot-clé (ex. &laquo; TTL &raquo;, &laquo; couche 3 &raquo;, &laquo; SSH &raquo;, &laquo; /27 &raquo;...).</p>
+
+        <ul id="questions-list">
+            <!-- OSI -->
+            <li data-keywords="couche transport caractéristiques ports fiabilité">
+                <a href="questions/osi.html#q1">Q1 - Caractéristiques de la couche transport</a>
+            </li>
+            <li data-keywords="couche réseau routage adresse IP">
+                <a href="questions/osi.html#q2">Q2 - Fonction de la couche réseau</a>
+            </li>
+            <li data-keywords="segmentation données unité PDU">
+                <a href="questions/osi.html#q3">Q3 - Unité de données de la couche transport</a>
+            </li>
+
+            <!-- IP & Sous-réseaux -->
+            <li data-keywords="adresse IP privée publique">
+                <a href="questions/ip-subnetting.html#q4">Q4 - Adresses IP privées</a>
+            </li>
+            <li data-keywords="masque sous-réseau /27">
+                <a href="questions/ip-subnetting.html#q5">Q5 - Nombre d’hôtes avec /27</a>
+            </li>
+            <li data-keywords="sous-réseau plage d’adresses">
+                <a href="questions/ip-subnetting.html#q6">Q6 - Plage d’adresses d’un sous-réseau</a>
+            </li>
+
+            <!-- Sans fil & Sécurité -->
+            <li data-keywords="sécurité sans fil WPA2 WPA3">
+                <a href="questions/wireless-security.html#q7">Q7 - Sécurité Wi-Fi (WPA2/WPA3)</a>
+            </li>
+            <li data-keywords="authentification SSID">
+                <a href="questions/wireless-security.html#q8">Q8 - Rôle du SSID</a>
+            </li>
+
+            <!-- IP & IPv4 -->
+            <li data-keywords="TTL IPv4 en-tête">
+                <a href="questions/ip-subnetting.html#q9">Q9 - TTL dans l’en-tête IPv4</a>
+            </li>
+
+            <!-- Protocoles & Ports -->
+            <li data-keywords="port 80 443 HTTP HTTPS">
+                <a href="questions/protocols-ports.html#q10">Q10 - Ports HTTP/HTTPS</a>
+            </li>
+            <li data-keywords="port 21 FTP">
+                <a href="questions/protocols-ports.html#q11">Q11 - Port FTP</a>
+            </li>
+            <li data-keywords="port 22 SSH">
+                <a href="questions/protocols-ports.html#q12">Q12 - Port SSH</a>
+            </li>
+            <li data-keywords="port 23 Telnet">
+                <a href="questions/protocols-ports.html#q13">Q13 - Port Telnet</a>
+            </li>
+            <li data-keywords="port 25 SMTP">
+                <a href="questions/protocols-ports.html#q14">Q14 - Port SMTP</a>
+            </li>
+            <li data-keywords="port 110 POP3">
+                <a href="questions/protocols-ports.html#q15">Q15 - Port POP3</a>
+            </li>
+            <li data-keywords="port 143 IMAP">
+                <a href="questions/protocols-ports.html#q16">Q16 - Port IMAP</a>
+            </li>
+
+            <!-- Commandes Cisco -->
+            <li data-keywords="commande Cisco show running-config">
+                <a href="questions/commands.html#q17">Q17 - Afficher la configuration actuelle</a>
+            </li>
+            <li data-keywords="commande Cisco show startup-config">
+                <a href="questions/commands.html#q18">Q18 - Afficher la configuration de démarrage</a>
+            </li>
+            <li data-keywords="commande Cisco copy running-config startup-config">
+                <a href="questions/commands.html#q19">Q19 - Sauvegarder la configuration</a>
+            </li>
+            <li data-keywords="commande Cisco ping traceroute">
+                <a href="questions/commands.html#q20">Q20 - Commandes de test de connectivité</a>
+            </li>
+
+            <!-- WAN -->
+            <li data-keywords="technologie WAN PPP HDLC">
+                <a href="questions/wan.html#q21">Q21 - Protocoles WAN (PPP, HDLC)</a>
+            </li>
+            <li data-keywords="technologie WAN DSL câble">
+                <a href="questions/wan.html#q22">Q22 - Technologies WAN (DSL, câble)</a>
+            </li>
+
+            <!-- IPv6 -->
+            <li data-keywords="adresse IPv6 format">
+                <a href="questions/ipv6.html#q23">Q23 - Format d’une adresse IPv6</a>
+            </li>
+            <li data-keywords="adresse IPv6 link-local">
+                <a href="questions/ipv6.html#q24">Q24 - Adresse IPv6 link-local</a>
+            </li>
+            <li data-keywords="ICMPv6 NS NA RA">
+                <a href="questions/ipv6.html#q25">Q25 - ICMPv6 : Neighbor Solicitation / Router Advertisement</a>
+            </li>
+
+            <!-- Dépannage -->
+            <li data-keywords="commande Cisco show ip interface brief">
+                <a href="questions/troubleshooting.html#q26">Q26 - Vérifier l’état des interfaces</a>
+            </li>
+            <li data-keywords="commande Cisco show cdp neighbors">
+                <a href="questions/troubleshooting.html#q27">Q27 - Voir les voisins CDP</a>
+            </li>
+            <li data-keywords="commande Cisco show arp">
+                <a href="questions/troubleshooting.html#q28">Q28 - Voir la table ARP</a>
+            </li>
+            <li data-keywords="commande Cisco show version">
+                <a href="questions/troubleshooting.html#q29">Q29 - Voir la version IOS</a>
+            </li>
+            <li data-keywords="commande Cisco show mac address-table">
+                <a href="questions/troubleshooting.html#q30">Q30 - Voir la table MAC</a>
+            </li>
+            <li data-keywords="commande Cisco show vlan">
+                <a href="questions/troubleshooting.html#q31">Q31 - Voir les VLANs</a>
+            </li>
+            <li data-keywords="commande Cisco show interface">
+                <a href="questions/troubleshooting.html#q32">Q32 - Détails d’une interface</a>
+            </li>
+            <li data-keywords="commande Cisco show ip route">
+                <a href="questions/troubleshooting.html#q33">Q33 - Voir la table de routage</a>
+            </li>
+            <li data-keywords="commande Cisco show running-config interface">
+                <a href="questions/troubleshooting.html#q34">Q34 - Voir la config d’une interface</a>
+            </li>
+            <li data-keywords="commande Cisco show controllers">
+                <a href="questions/troubleshooting.html#q35">Q35 - Voir les contrôleurs (ex. DCE)</a>
+            </li>
+            <li data-keywords="full-duplex collision">
+                <a href="questions/troubleshooting.html#q36">Q36 - Qui peut transmettre sans collision en full-duplex ?</a>
+            </li>
+            <li data-keywords="FCS trame Ethernet">
+                <a href="questions/troubleshooting.html#q37">Q37 - Qui vérifie le FCS d’une trame ?</a>
+            </li>
+            <li data-keywords="démarrage routeur Cisco POST bootstrap IOS startup-config">
+                <a href="questions/troubleshooting.html#q38">Q38 - Étapes du démarrage d’un routeur Cisco</a>
+            </li>
+            <li data-keywords="modèle OSI TCP/IP correspondance">
+                <a href="questions/osi.html#q40">Q40 - Correspondance OSI / TCP/IP</a>
+            </li>
+        </ul>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>CCNA 1 – Révision pour l’examen final ITN v7.0</p>
+</footer>
+
+<script src="js/search.js"></script>
+</body>
+</html>

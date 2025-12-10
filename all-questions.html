@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CCNA 1 – Toutes les questions & réponses</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Page unique regroupant toutes les questions et réponses CCNA 1 ITN v7 pour révision rapide.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>CCNA 1 – Toutes les questions & réponses</h1>
+    <p>Notions de base sur les réseaux (ITN v7.0) – Page unique</p>
+</header>
+
+<nav class="main-nav">
+    <a href="index.html">Accueil</a>
+    <a href="questions/osi.html">Modèle OSI</a>
+    <a href="questions/ip-subnetting.html">IP & Sous-réseaux</a>
+    <a href="questions/wireless-security.html">Sans fil & Sécurité</a>
+    <a href="questions/commands.html">Commandes Cisco</a>
+    <a href="questions/protocols-ports.html">Protocoles & Ports</a>
+    <a href="questions/wan.html">Technologies WAN</a>
+    <a href="questions/ipv6.html">IPv6</a>
+    <a href="questions/troubleshooting.html">Dépannage & Divers</a>
+    <a href="all-questions.html" class="active">Tout en un</a>
+</nav>
+
+<main class="content">
+    <section class="qa-section">
+        <h2>1. Modèle OSI & TCP/IP</h2>
+
+        <article class="question" id="q1">
+            <h3>Q1. Quelles caractéristiques décrivent les protocoles de la couche transport ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Ils fournissent des mécanismes de <strong>contrôle de flux</strong> et de <strong>fiabilité</strong>.</li>
+                <li class="correct">Ils utilisent des <strong>numéros de port</strong> pour identifier les applications.</li>
+                <li class="correct">Ils segmentent et réassemblent les données provenant de la couche application.</li>
+                <li>TCP est toujours plus rapide et avec moins de surcharge que UDP. (faux)</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q2">
+            <h3>Q2. Quelle couche du modèle OSI est responsable de la sélection du meilleur chemin ?</h3>
+            <p class="answer"><span class="correct">Couche 3 – Couche réseau (Network)</span></p>
+        </article>
+
+        <article class="question" id="q3">
+            <h3>Q3. Quelle couche du modèle OSI gère la qualité de la transmission de bout en bout ?</h3>
+            <p class="answer"><span class="correct">Couche 4 – Couche transport</span></p>
+        </article>
+
+        <article class="question" id="q4">
+            <h3>Q4. Quelle couche du modèle OSI prépare les données pour l’envoi sur le média physique ?</h3>
+            <p class="answer"><span class="correct">Couche 2 – Couche liaison de données (Data Link)</span></p>
+        </article>
+
+        <article class="question" id="q5">
+            <h3>Q5. Quelle couche du modèle OSI gère l’interaction directe avec les applications utilisateur ?</h3>
+            <p class="answer"><span class="correct">Couche 7 – Couche application</span></p>
+        </article>
+
+        <article class="question" id="q6">
+            <h3>Q6. Quelle couche du modèle OSI gère la présentation et la syntaxe des données ?</h3>
+            <p class="answer"><span class="correct">Couche 6 – Couche présentation</span></p>
+        </article>
+
+        <article class="question" id="q7">
+            <h3>Q7. Quelle couche du modèle OSI contrôle l’établissement, le maintien et la fermeture des sessions ?</h3>
+            <p class="answer"><span class="correct">Couche 5 – Couche session</span></p>
+        </article>
+
+        <article class="question" id="q8">
+            <h3>Q8. Quelle couche du modèle OSI gère les signaux électriques, optiques ou radio sur le média ?</h3>
+            <p class="answer"><span class="correct">Couche 1 – Couche physique</span></p>
+        </article>
+
+        <article class="question" id="q40">
+            <h3>Q9. Correspondance simplifiée entre le modèle OSI et TCP/IP ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Couches OSI 5, 6, 7 → couche <strong>Application</strong> du modèle TCP/IP.</li>
+                <li class="correct">Couche OSI 4 → couche <strong>Transport</strong> TCP/IP.</li>
+                <li class="correct">Couche OSI 3 → couche <strong>Internet</strong> TCP/IP.</li>
+                <li class="correct">Couches OSI 1 et 2 → couche <strong>Accès réseau</strong> TCP/IP.</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>2. IPv4, ARP & Sous-réseaux</h2>
+
+        <article class="question" id="q9">
+            <h3>Q10. Quelle valeur dans l’en-tête IPv4 est diminuée par chaque routeur traversé ?</h3>
+            <p class="answer">
+                <span class="correct">Le champ <strong>TTL</strong> (Time To Live).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q11">
+            <h3>Q11. Réseau 192.168.10.0/24 : quel masque pour obtenir 4 sous-réseaux de taille à peu près équivalente ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>/26</strong> (255.255.255.192) ou <strong>/27</strong> (255.255.255.224) selon le nombre précis d’hôtes requis par sous-réseau.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q27">
+            <h3>Q12. Un réseau doit supporter 61 hôtes. Quel est le plus petit masque possible ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>/26</strong> (255.255.255.192) – 62 hôtes utilisables.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q70">
+            <h3>Q13. Un réseau doit supporter 4 hôtes. Quel est le plus petit masque possible ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>/29</strong> (255.255.255.248) – 6 hôtes utilisables.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q12">
+            <h3>Q14. Pour 3 petits sous-réseaux dans un /24, quel masque permet de limiter le gaspillage d’adresses ?</h3>
+            <p class="answer">
+                <span class="correct">Un masque <strong>/27</strong> (255.255.255.224) par sous-réseau (8 sous-réseaux de 30 hôtes).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q13">
+            <h3>Q15. Quelle adresse ne change pas même si un PC est déplacé dans différents réseaux IP ?</h3>
+            <p class="answer">
+                <span class="correct">L’<strong>adresse MAC</strong> de l’interface (adresse physique), tant que la carte réseau ne change pas.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q14">
+            <h3>Q16. Effet d’une passerelle par défaut mal configurée sur un hôte ?</h3>
+            <p class="answer">
+                <span class="correct">L’hôte peut joindre les appareils de son <strong>réseau local</strong>, mais pas les réseaux distants.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q15">
+            <h3>Q17. Quelle interface de routeur doit être configurée comme passerelle par défaut d’un hôte ?</h3>
+            <p class="answer">
+                <span class="correct">L’interface du routeur appartenant au <strong>même sous-réseau IP</strong> que l’hôte.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q20-arp">
+            <h3>Q18. Un hôte veut envoyer un paquet vers un réseau distant mais n’a aucun mappage ARP. Comment obtient-il l’adresse MAC de destination ?</h3>
+            <p class="answer">
+                <span class="correct">Il envoie une <strong>requête ARP broadcast</strong> pour obtenir l’adresse MAC de la passerelle par défaut.</span>
+            </p>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>3. Réseaux sans fil & Sécurité</h2>
+
+        <article class="question" id="q16">
+            <h3>Q19. Quels éléments sont à considérer lors de la conception d’un réseau sans fil ? (3 réponses)</h3>
+            <ul class="answer-choices">
+                <li class="correct">La <strong>zone de couverture</strong>.</li>
+                <li class="correct">Les <strong>interférences</strong> (RFI, EMI).</li>
+                <li class="correct">La <strong>sécurité</strong> (authentification, chiffrement).</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q17">
+            <h3>Q20. Quelles méthodes sont adaptées pour sécuriser un Wi‑Fi moderne ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>WPA2</strong> ou <strong>WPA3</strong> avec chiffrement fort.</li>
+                <li class="correct"><strong>PSK</strong> pour les petites installations.</li>
+                <li class="correct"><strong>802.1X / EAP</strong> avec serveur d’authentification.</li>
+                <li>WEP est encore recommandé. (faux)</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>4. Commandes & tests réseau</h2>
+
+        <article class="question" id="q18">
+            <h3>Q21. Que vérifie la commande <code>ping 127.0.0.1</code> ?</h3>
+            <p class="answer">
+                <span class="correct">Le bon fonctionnement de la <strong>pile TCP/IP locale</strong> de l’hôte.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q19">
+            <h3>Q22. Commande pour configurer l’encapsulation PPP sur une interface série ?</h3>
+            <p class="answer">
+                <span class="correct"><code>encapsulation ppp</code> (en mode configuration d’interface série).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q20">
+            <h3>Q23. Commande pour afficher la configuration courante d’un routeur/commutateur ?</h3>
+            <p class="answer">
+                <span class="correct"><code>show running-config</code></span>
+            </p>
+        </article>
+
+        <article class="question" id="q21">
+            <h3>Q24. Commande pour afficher la table de routage IPv4 ?</h3>
+            <p class="answer">
+                <span class="correct"><code>show ip route</code></span>
+            </p>
+        </article>
+
+        <article class="question" id="q22">
+            <h3>Q25. Commandes pour visualiser rapidement l’état des interfaces ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><code>show ip interface brief</code> – résumé.</li>
+                <li class="correct"><code>show interfaces</code> – détails.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q38">
+            <h3>Q26. Créer un utilisateur local avec mot de passe secret (par ex. pour SSH) ?</h3>
+            <p class="answer">
+                <span class="correct"><code>username admin secret MonMotDePasse</code></span>
+            </p>
+        </article>
+
+        <article class="question" id="q39">
+            <h3>Q27. Étapes minimales pour activer uniquement SSH sur les lignes VTY ?</h3>
+            <ol class="answer-choices">
+                <li class="correct"><code>ip domain-name exemple.local</code></li>
+                <li class="correct"><code>crypto key generate rsa</code></li>
+                <li class="correct"><code>username admin secret mdp</code></li>
+                <li class="correct">
+                    <pre><code>line vty 0 4
+ login local
+ transport input ssh</code></pre>
+                </li>
+            </ol>
+        </article>
+
+        <article class="question" id="q8-win">
+            <h3>Q28. Sous Windows, quelle commande permet d’afficher la configuration IP de la machine ?</h3>
+            <p class="answer">
+                <span class="correct"><code>ipconfig</code></span>
+            </p>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>5. Protocoles & ports</h2>
+
+        <article class="question" id="q23">
+            <h3>Q29. Port UDP 69 : quel service ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>TFTP</strong> (Trivial File Transfer Protocol).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q24">
+            <h3>Q30. Port TCP 22 : quel service ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>SSH</strong> (Secure Shell).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q25">
+            <h3>Q31. Port 53 : quel service ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>DNS</strong> (TCP ou UDP 53).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q26">
+            <h3>Q32. Ports 67 et 68 : quel protocole ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>DHCP</strong>.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q7-pop3">
+            <h3>Q33. Port TCP 110 : quel service ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>POP3</strong> (Post Office Protocol version 3).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q52-http">
+            <h3>Q34. Port TCP 80 : quel service ?</h3>
+            <p class="answer">
+                <span class="correct"><strong>HTTP</strong>.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q27udp">
+            <h3>Q35. Quels types d’applications utilisent généralement UDP pour limiter la latence ?</h3>
+            <p class="answer">
+                <span class="correct">Applications de <strong>streaming</strong> audio/vidéo, <strong>VoIP</strong>, jeux en ligne, etc.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q43">
+            <h3>Q36. Exemples de protocoles applicatifs utilisant UDP ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">DNS (pour la majorité des requêtes).</li>
+                <li class="correct">TFTP.</li>
+                <li class="correct">DHCP.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q44">
+            <h3>Q37. Exemples de protocoles applicatifs utilisant TCP ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">HTTP / HTTPS.</li>
+                <li class="correct">FTP.</li>
+                <li class="correct">SSH.</li>
+                <li class="correct">SMTP.</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>6. Technologies WAN</h2>
+
+        <article class="question" id="q28">
+            <h3>Q38. Quelles technologies sont caractéristiques d’un réseau WAN ? (2 réponses)</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>DSL</strong>.</li>
+                <li class="correct">Lignes louées de type <strong>T1/E1</strong>.</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>7. IPv6</h2>
+
+        <article class="question" id="q31">
+            <h3>Q39. Un message IPv6 est envoyé à FF02::1. Quels périphériques le reçoivent ?</h3>
+            <p class="answer">
+                <span class="correct">Tous les <strong>nœuds IPv6</strong> de la liaison locale (multicast all-nodes).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q32">
+            <h3>Q40. Avec SLAAC, que fait un hôte avant d’utiliser l’adresse générée ?</h3>
+            <p class="answer">
+                <span class="correct">Il effectue une <strong>DAD</strong> (Duplicate Address Detection) via ICMPv6.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q33">
+            <h3>Q41. Quel type d’adresse IPv6 permet une communication limitée au lien local ?</h3>
+            <p class="answer">
+                <span class="correct">Une adresse <strong>lien-local</strong> (préfixe <strong>fe80::/10</strong>).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q51-icmpv6">
+            <h3>Q42. Quelles sont deux trames ICMPv6 qui n’existent pas en ICMPv4 ? (2 réponses)</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>Neighbor Solicitation</strong>.</li>
+                <li class="correct"><strong>Router Advertisement</strong>.</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="qa-section">
+        <h2>8. Électricité, câblage, collision, démarrage</h2>
+
+        <article class="question" id="q29">
+            <h3>Q43. Quels éléments sont nécessaires pour qu’un courant électrique circule ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Une <strong>boucle fermée</strong>.</li>
+                <li class="correct">Une <strong>source de tension</strong>.</li>
+                <li class="correct">Une <strong>charge</strong>.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q30">
+            <h3>Q44. Problèmes possibles lors de la fabrication d’un câble cuivre ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Paires <strong>trop détorsadées</strong> près du connecteur.</li>
+                <li class="correct"><strong>Mauvais type de connecteur</strong> (catégorie inadaptée).</li>
+                <li class="correct"><strong>Blindage</strong> mal géré (dans le cas d’un câble blindé).</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q34">
+            <h3>Q45. Quels équipements créent un domaine de collision ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>Hub</strong> (concentrateur).</li>
+                <li class="correct"><strong>Répéteur</strong>.</li>
+                <li class="correct"><strong>Pont (bridge)</strong> – un par segment.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q35">
+            <h3>Q46. Qui peut transmettre simultanément sans collision en Ethernet full‑duplex ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>Commutateur</strong> (un domaine de collision par port).</li>
+                <li class="correct"><strong>Routeur</strong>.</li>
+                <li class="correct">Hôtes reliés en <strong>full‑duplex</strong> à un switch.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q36">
+            <h3>Q47. Qui vérifie le champ FCS d’une trame Ethernet ?</h3>
+            <p class="answer">
+                <span class="correct">Tout dispositif qui <strong>reçoit la trame</strong> (PC, commutateur, routeur).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q37">
+            <h3>Q48. Grandes étapes du processus de démarrage d’un routeur Cisco ?</h3>
+            <ol class="answer-choices">
+                <li class="correct"><strong>POST</strong> (Power-On Self Test).</li>
+                <li class="correct">Exécution du programme <strong>bootstrap</strong>.</li>
+                <li class="correct">Localisation et chargement de l’<strong>IOS</strong>.</li>
+                <li class="correct">Chargement de la <strong>startup-config</strong> (configuration de démarrage).</li>
+            </ol>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>CCNA 1 – Page unique de révision. Imprimable.</p>
+</footer>
+</body>
+</html>

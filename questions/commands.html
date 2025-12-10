@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Commandes Cisco – CCNA 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>Commandes & tests réseau</h1>
+    <p>CCNA 1 – Notions de base sur les réseaux</p>
+</header>
+
+<nav class="main-nav">
+    <a href="../index.html">Accueil</a>
+    <a href="osi.html">Modèle OSI</a>
+    <a href="ip-subnetting.html">IP & Sous-réseaux</a>
+    <a href="wireless-security.html">Sans fil & Sécurité</a>
+    <a href="commands.html" class="active">Commandes Cisco</a>
+    <a href="protocols-ports.html">Protocoles & Ports</a>
+    <a href="wan.html">Technologies WAN</a>
+    <a href="ipv6.html">IPv6</a>
+    <a href="troubleshooting.html">Dépannage & Divers</a>
+    <a href="all-questions.html">Tout en un</a>
+</nav>
+
+<main class="content">
+    <section class="qa-section">
+        <h2>Questions – Commandes de base</h2>
+
+        <article class="question" id="q18">
+            <h3>Q18. Que vérifie la commande <code>ping 127.0.0.1</code> sur un PC ?</h3>
+            <p class="answer">
+                <span class="correct">Elle teste uniquement la <strong>pile TCP/IP locale</strong> de l’hôte (boucle locale).</span>
+            </p>
+        </article>
+
+        <article class="question" id="q19">
+            <h3>Q19. Quelle commande configure l’encapsulation PPP sur une interface série ?</h3>
+            <p class="answer">
+                <span class="correct">En mode configuration d’interface : <code>encapsulation ppp</code></span>
+            </p>
+        </article>
+
+        <article class="question" id="q20">
+            <h3>Q20. Quelle commande affiche la configuration courante d’un routeur ou d’un commutateur ?</h3>
+            <p class="answer">
+                <span class="correct"><code>show running-config</code></span>
+            </p>
+        </article>
+
+        <article class="question" id="q21">
+            <h3>Q21. Quelle commande affiche la table de routage IPv4 ?</h3>
+            <p class="answer">
+                <span class="correct"><code>show ip route</code></span>
+            </p>
+        </article>
+
+        <article class="question" id="q22">
+            <h3>Q22. Quelles commandes permettent de visualiser l’état des interfaces ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><code>show ip interface brief</code> – résumé des interfaces.</li>
+                <li class="correct"><code>show interfaces</code> – détails complets.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q38">
+            <h3>Q38. Comment créer un utilisateur local avec mot de passe secret (par ex. pour SSH) ?</h3>
+            <p class="answer">
+                <span class="correct">En mode configuration globale :<br>
+                    <code>username admin secret MonMotDePasse</code>
+                </span>
+            </p>
+        </article>
+
+        <article class="question" id="q39">
+            <h3>Q39. Quelles étapes permettent d’activer SSH sur un routeur Cisco ?</h3>
+            <ol class="answer-choices">
+                <li class="correct">Définir un nom de domaine : <code>ip domain-name exemple.local</code></li>
+                <li class="correct">Générer les clés RSA : <code>crypto key generate rsa</code></li>
+                <li class="correct">Créer au moins un utilisateur local : <code>username admin secret mdp</code></li>
+                <li class="correct">Configurer les lignes VTY :
+                    <pre><code>line vty 0 4
+ login local
+ transport input ssh</code></pre>
+                </li>
+            </ol>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>CCNA 1 – Commandes de base.</p>
+</footer>
+</body>
+</html>

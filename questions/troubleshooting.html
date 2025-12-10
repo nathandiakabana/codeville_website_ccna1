@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dépannage & Divers – CCNA 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>Dépannage & Divers</h1>
+    <p>CCNA 1 – Notions de base sur les réseaux</p>
+</header>
+
+<nav class="main-nav">
+    <a href="../index.html">Accueil</a>
+    <a href="osi.html">Modèle OSI</a>
+    <a href="ip-subnetting.html">IP & Sous-réseaux</a>
+    <a href="wireless-security.html">Sans fil & Sécurité</a>
+    <a href="commands.html">Commandes Cisco</a>
+    <a href="protocols-ports.html">Protocoles & Ports</a>
+    <a href="wan.html">Technologies WAN</a>
+    <a href="ipv6.html">IPv6</a>
+    <a href="troubleshooting.html" class="active">Dépannage & Divers</a>
+    <a href="all-questions.html">Tout en un</a>
+</nav>
+
+<main class="content">
+    <section class="qa-section">
+        <h2>Questions – Électricité, câblage, démarrage, modèles</h2>
+
+        <article class="question" id="q29">
+            <h3>Q29. Quels éléments sont nécessaires pour qu’un courant électrique circule ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Une <strong>boucle fermée</strong> (circuit fermé).</li>
+                <li class="correct">Une <strong>source de tension</strong>.</li>
+                <li class="correct">Une <strong>charge</strong>.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q30">
+            <h3>Q30. Quels problèmes peuvent apparaître lorsqu’un câble cuivre est mal fabriqué ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Paires <strong>trop détorsadées</strong> près du connecteur.</li>
+                <li class="correct"><strong>Mauvais type de connecteur</strong> (catégorie inadaptée).</li>
+                <li class="correct"><strong>Blindage</strong> ou treillis mal raccordé ou retiré.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q34">
+            <h3>Q34. Quels équipements créent un domaine de collision ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>Concentrateur (hub)</strong>.</li>
+                <li class="correct"><strong>Répéteur</strong>.</li>
+                <li class="correct"><strong>Pont (bridge)</strong> (domaine par segment relié).</li>
+                <li>Commutateur moderne (un domaine par port, donc réduit les collisions).</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q35">
+            <h3>Q35. Quels équipements peuvent transmettre simultanément sur un réseau Ethernet sans collision ?</h3>
+            <ul class="answer-choices">
+                <li class="correct"><strong>Commutateur</strong> en mode full-duplex (un domaine de collision par port).</li>
+                <li class="correct"><strong>Routeur</strong>.</li>
+                <li class="correct">Hôtes en <strong>full-duplex</strong> vers un switch.</li>
+            </ul>
+        </article>
+
+        <article class="question" id="q36">
+            <h3>Q36. Quel équipement vérifie le champ FCS (Frame Check Sequence) d’une trame Ethernet ?</h3>
+            <p class="answer">
+                <span class="correct">Tout équipement qui <strong>reçoit la trame</strong> (PC, commutateur, routeur).</span>
+            </p>
+            <p class="note">S’il détecte une erreur, la trame est généralement rejetée.</p>
+        </article>
+
+        <article class="question" id="q37">
+            <h3>Q37. Quelles sont les grandes étapes du processus de démarrage d’un routeur Cisco ?</h3>
+            <ol class="answer-choices">
+                <li class="correct"><strong>POST</strong> (Power-On Self Test).</li>
+                <li class="correct">Chargement du programme <strong>bootstrap</strong>.</li>
+                <li class="correct">Localisation et chargement de l’<strong>IOS</strong>.</li>
+                <li class="correct">Chargement du fichier de <strong>configuration de démarrage</strong> (startup-config).</li>
+            </ol>
+        </article>
+
+        <article class="question" id="q40">
+            <h3>Q40. Correspondance simplifiée entre le modèle OSI et TCP/IP ?</h3>
+            <ul class="answer-choices">
+                <li class="correct">Couches OSI 5, 6, 7 → couche <strong>Application</strong> du modèle TCP/IP.</li>
+                <li class="correct">Couche OSI 4 → couche <strong>Transport</strong> TCP/IP.</li>
+                <li class="correct">Couche OSI 3 → couche <strong>Internet</strong> TCP/IP.</li>
+                <li class="correct">Couches OSI 1 et 2 → couche <strong>Accès réseau</strong> TCP/IP.</li>
+            </ul>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>CCNA 1 – Dépannage & Divers.</p>
+</footer>
+</body>
+</html>

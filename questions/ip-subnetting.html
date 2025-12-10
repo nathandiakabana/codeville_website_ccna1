@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>IP & Sous-réseaux – CCNA 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>Adressage IP & Sous-réseaux</h1>
+    <p>CCNA 1 – Notions de base sur les réseaux</p>
+</header>
+
+<nav class="main-nav">
+    <a href="../index.html">Accueil</a>
+    <a href="osi.html">Modèle OSI</a>
+    <a href="ip-subnetting.html" class="active">IP & Sous-réseaux</a>
+    <a href="wireless-security.html">Sans fil & Sécurité</a>
+    <a href="commands.html">Commandes Cisco</a>
+    <a href="protocols-ports.html">Protocoles & Ports</a>
+    <a href="wan.html">Technologies WAN</a>
+    <a href="ipv6.html">IPv6</a>
+    <a href="troubleshooting.html">Dépannage & Divers</a>
+    <a href="all-questions.html">Tout en un</a>
+</nav>
+
+<main class="content">
+    <section class="qa-section">
+        <h2>Questions – IPv4, masque, passerelle</h2>
+
+        <article class="question" id="q9">
+            <h3>Q9. Quel champ de l’en-tête IPv4 est décrémenté par chaque routeur traversé ?</h3>
+            <p class="answer"><span class="correct">Le champ <strong>TTL (Time To Live)</strong>.</span></p>
+            <p class="note">Il évite qu’un paquet boucle indéfiniment en réseau.</p>
+        </article>
+
+        <article class="question" id="q10">
+            <h3>Q10. Quel masque de sous-réseau permet de créer plusieurs sous-réseaux de taille moyenne (environ 62 hôtes) ?</h3>
+            <p class="answer">
+                <span class="correct">Masque <strong>/26</strong> soit <strong>255.255.255.192</strong>.</span>
+            </p>
+            <p class="note">Un /26 fournit 64 adresses dont 62 utilisables.</p>
+        </article>
+
+        <article class="question" id="q11">
+            <h3>Q11. On dispose du réseau 192.168.10.0/24 et on souhaite 4 sous-réseaux de taille similaire. Quel masque utiliser ?</h3>
+            <p class="answer">
+                <span class="correct">Masque <strong>/27</strong> soit <strong>255.255.255.224</strong>.</span>
+            </p>
+            <p class="note">Un /27 fournit 8 sous-réseaux de 32 adresses (30 hôtes utiles).</p>
+        </article>
+
+        <article class="question" id="q12">
+            <h3>Q12. Un site a 3 petits sous-réseaux (téléphones, PC, imprimantes). Quel masque économique utiliser ?</h3>
+            <p class="answer">
+                <span class="correct">Masque <strong>/27</strong> (255.255.255.224) pour chaque sous-réseau.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q13">
+            <h3>Q13. Quelle adresse ne change pas même si un PC est déplacé dans différents réseaux IP (sans changer de carte réseau) ?</h3>
+            <p class="answer">
+                <span class="correct">L’<strong>adresse MAC</strong> (adresse physique) de l’interface.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q14">
+            <h3>Q14. Que se passe-t-il si la passerelle par défaut d’un hôte est mal configurée ?</h3>
+            <p class="answer">
+                <span class="correct">L’hôte peut communiquer avec les appareils de <strong>son réseau local</strong>, mais pas avec les réseaux distants.</span>
+            </p>
+        </article>
+
+        <article class="question" id="q15">
+            <h3>Q15. Quelle interface d’un routeur doit être configurée comme passerelle par défaut pour un hôte H1 ?</h3>
+            <p class="answer">
+                <span class="correct">L’interface du routeur <strong>dans le même sous-réseau IP</strong> que H1 (ex. G0/0 ou SVI correspondante).</span>
+            </p>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>CCNA 1 – IP & Sous-réseaux.</p>
+</footer>
+</body>
+</html>
